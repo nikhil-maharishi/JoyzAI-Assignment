@@ -1,0 +1,10 @@
+<li>
+    <span class="name">{{ node.name }}</span>
+    @if (node.children?.length) {
+    <ul>
+        @for (child of node.children; track $index) {
+        <app-tree-node [node]="child"></app-tree-node>
+        }
+    </ul>
+    }
+</li>
